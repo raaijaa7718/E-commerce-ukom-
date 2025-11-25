@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Perusahaan | M Marketplace</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        /* Gaya Navbar & Footer (Disesuaikan dari web sebelumnya) */
+        .navbar-minimal .nav-link {
+            font-weight: 500;
+            color: #333 !important;
+            margin: 0 10px;
+            transition: color 0.2s;
+        }
+        .navbar-minimal .nav-link:hover {
+            color: var(--bs-primary) !important;
+        }
+        .navbar-action-btn {
+            border: none !important;
+            background-color: transparent !important;
+            color: #555 !important;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .navbar-action-btn:hover {
+            background-color: #f0f0f0 !important;
+            color: var(--bs-primary) !important;
+        }
+        
+        /* Gaya Tambahan untuk Halaman About Us */
+        .vision-mission-card {
+            background-color: #f8f9fa;
+            border-left: 5px solid var(--bs-primary);
+            border-radius: 8px;
+        }
+        .value-icon {
+            font-size: 2.5rem;
+            color: var(--bs-primary);
+        }
+
+        /* --- MEDIA QUERIES UNTUK MOBILE (DIBAWAH 768px) --- */
+        @media (max-width: 768px) {
+            .navbar-minimal {
+                display: none !important;
+            }
+            main h1 {
+                font-size: 1.75rem;
+            }
+            .timeline-item {
+                border-left: none !important;
+                padding-left: 0 !important;
+            }
+            .timeline-icon {
+                display: none;
+            }
+            footer p, footer a {
+                font-size: 0.7rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <button class="btn btn-light d-lg-none navbar-action-btn me-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <i class="bi bi-list fs-4"></i>
+            </button>
+            
+            <img src="assets/img/logo toko.jpg" alt="" class="rounded-circle mx-auto card-img-top p-1" style="width:50px;">
+
+            <a class="navbar-brand fw-bold text-primary" href="#">One Marketplace</a>
+            
+            <div class="collapse navbar-collapse justify-content-center d-none d-lg-flex navbar-minimal">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="produk.html">Katalog Produk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-primary" aria-current="page" href="#">Tentang Kami</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="d-flex align-items-center">
+                <button class="btn btn-outline-primary" type="button">
+                    <i class="bi bi-person"></i> Login
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold text-primary" id="offcanvasNavbarLabel">One Marketplace</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Beranda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="produk.html">Katalog Produk</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-primary" href="#">Tentang Kami</a>
+          </li>
+          <li><hr></li>
+           <li class="nav-item">
+            <a class="nav-link btn btn-primary text-white" href="#">Login/Daftar</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <main class="container mt-5 mb-5">
+        
+        <h1 class="display-5 fw-bold mb-4 text-center text-md-start">Tentang One Marketplace</h1>
+
+        <div class="row g-5">
+            
+            <div class="col-md-7">
+                
+                <div class="vision-mission-card p-4 mb-5">
+                    <h2 class="text-primary mb-3"><i class="bi bi-eye-fill me-2"></i> Visi Kami</h2>
+                    <p class="lead">Menjadi platform *e-commerce* terdepan di Asia Tenggara yang memberdayakan UMKM lokal dan memberikan pengalaman berbelanja terbaik bagi konsumen.</p>
+                    
+                    <hr>
+
+                    <h2 class="text-primary mb-3"><i class="bi bi-flag-fill me-2"></i> Misi Kami</h2>
+                    <ul>
+                        <li>Menyediakan beragam pilihan produk berkualitas dengan harga kompetitif.</li>
+                        <li>Membangun ekosistem yang aman, transparan, dan terpercaya bagi penjual dan pembeli.</li>
+                        <li>Terus berinovasi dalam teknologi untuk kemudahan transaksi.</li>
+                    </ul>
+                </div>
+                
+                <h3 class="mb-4">Perjalanan Kami</h3>
+                
+                <div class="border-start ps-3">
+                    
+                    <div class="d-flex align-items-start mb-4 timeline-item">
+                        <i class="bi bi-dot fs-1 text-primary timeline-icon" style="margin-left: -19px;"></i>
+                        <div class="ms-3">
+                            <h5 class="fw-bold mb-0">2015 - Pendirian</h5>
+                            <small class="text-muted">Didirikan di Jakarta dengan fokus pada produk elektronik.</small>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-start mb-4 timeline-item">
+                        <i class="bi bi-dot fs-1 text-primary timeline-icon" style="margin-left: -19px;"></i>
+                        <div class="ms-3">
+                            <h5 class="fw-bold mb-0">2018 - Ekspansi Kategori</h5>
+                            <small class="text-muted">Menambah kategori Fashion dan Rumah Tangga, mencapai 1 juta pengguna aktif.</small>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-start mb-4 timeline-item">
+                        <i class="bi bi-dot fs-1 text-primary timeline-icon" style="margin-left: -19px;"></i>
+                        <div class="ms-3">
+                            <h5 class="fw-bold mb-0">2023 - Menjadi Regional Leader</h5>
+                            <small class="text-muted">Memasuki pasar regional dan meluncurkan layanan pembayaran digital terintegrasi.</small>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="col-md-5">
+                <div class="" style="top: 20px;">
+                    
+                    <div class="card p-4 shadow-sm mb-4">
+                        <h4 class="mb-4 text-center">Nilai Inti Kami</h4>
+                        
+                        <div class="text-center mb-3">
+                            <i class="bi bi-lightbulb-fill value-icon text-warning"></i>
+                            <p class="fw-bold mb-0 mt-2">Inovasi</p>
+                            <small class="text-muted">Selalu mencari cara baru untuk melayani lebih baik.</small>
+                        </div>
+                        
+                        <div class="text-center mb-3">
+                            <i class="bi bi-hand-thumbs-up-fill value-icon text-success"></i>
+                            <p class="fw-bold mb-0 mt-2">Integritas</p>
+                            <small class="text-muted">Menjaga transparansi dan kepercayaan dalam setiap transaksi.</small>
+                        </div>
+                        
+                        <div class="text-center">
+                            <i class="bi bi-people-fill value-icon text-info"></i>
+                            <p class="fw-bold mb-0 mt-2">Kolaborasi</p>
+                            <small class="text-muted">Membangun kemitraan yang kuat dengan penjual dan komunitas.</small>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-4 shadow-sm">
+                        <h4 class="mb-3">Kantor Pusat</h4>
+                        <h5 class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>One Marketplace HQ</h5>
+                        <p class="small text-muted">Jl. Jend. Sudirman No. 123, Jakarta Selatan, 12930, Indonesia.</p>
+                        <a href="#" class="btn btn-outline-secondary btn-sm mt-2"><i class="bi bi-map me-2"></i> Lihat di Peta</a>
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+        
+    </main>
+
+    <footer class="bg-light py-4 mt-5 border-top">
+        <div class="container text-center">
+            <p class="text-muted small mb-3">© 2025 Marketplace Anda. Semua Hak Dilindungi.</p>
+            <div class="d-flex justify-content-center gap-4 small flex-wrap"> 
+                <a href="#" class="text-decoration-none text-muted">Tentang Kami</a>
+                <a href="#" class="text-decoration-none text-muted">Bantuan</a>
+                <a href="#" class="text-decoration-none text-muted">Syarat & Ketentuan</a>
+                <a href="#" class="text-decoration-none text-muted">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

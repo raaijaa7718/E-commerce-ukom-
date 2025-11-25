@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda Marketplace Minimalis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+    <!--navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <button class="btn btn-light d-lg-none navbar-action-btn me-3" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <i class="bi bi-list fs-4"></i>
+            </button>
+
+
+            <a class="navbar-brand fw-bold text-primary" href="#"><img src="assets/img/logo toko.jpg" alt=""
+                    class="rounded-circle mx-auto card-img-top p-3" style="width:60px;">One Marketplace</a>
+
+            <div class="collapse navbar-collapse justify-content-center d-none d-lg-flex navbar-minimal">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active text-primary" aria-current="page" href="#">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="produk.html">Katalog Produk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang Kami</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="d-flex align-items-center">
+                <button class="btn btn-light rounded-circle me-3 navbar-action-btn" type="button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <button class="btn btn-light rounded-circle me-3 position-relative navbar-action-btn" type="button">
+                    <i class="bi bi-cart"></i>
+                    <span
+                        class="badge bg-danger position-absolute top-0 start-100 translate-middle rounded-pill">3</span>
+                </button>
+                <button class="btn btn-outline-primary d-none d-sm-block" type="button">
+                    <i class="bi bi-person"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold text-primary" id="offcanvasNavbarLabel">One Marketplace</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                    <a class="nav-link active text-primary" aria-current="page" href="#">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produk.html">Katalog Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="tentang.html">Tentang Kami</a>
+                </li>
+                <li>
+                    <hr>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link btn btn-primary text-white" href="#">Login/Daftar</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!--banner-->
+    <main class="container mt-4">
+
+        <section class="hero-banner d-flex align-items-center justify-content-between p-5" style="background-color: rgb(170, 170, 170);">
+            <div>
+                <h1 class="display-5 fw-bold mb-3">Diskon Akhir Tahun!</h1>
+                <p class="lead">Hemat hingga <span class="text-danger fw-bold">70%</span> untuk semua kategori.</p>
+                <a href="#" class="btn btn-primary btn-lg mt-3">Lihat Semua Promo</a>
+            </div>
+            <img src=""
+                class="img-fluid rounded shadow-sm d-none d-md-block" alt="">
+        </section>
+        <!--keterangan1-->
+        <section class="mb-5 text-center">
+            <h2 class="mb-4">Akses Cepat Kategori</h2>
+            <div class="row row-cols-2 row-cols-md-5 g-4 justify-content-center">
+                <div class="col">
+                    <a href="#" class="d-block p-3 border rounded text-decoration-none text-dark card-shop h-100">
+                        <i class="bi bi-phone fs-2 text-primary"></i>
+                        <p class="mt-2 mb-0">Elektronik</p>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#" class="d-block p-3 border rounded text-decoration-none text-dark card-shop h-100">
+                        <i class="bi bi-bag fs-2 text-primary"></i>
+                        <p class="mt-2 mb-0">Fashion Pria</p>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#" class="d-block p-3 border rounded text-decoration-none text-dark card-shop h-100">
+                        <i class="bi bi-house fs-2 text-primary"></i>
+                        <p class="mt-2 mb-0">Rumah Tangga</p>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#" class="d-block p-3 border rounded text-decoration-none text-dark card-shop h-100">
+                        <i class="bi bi-heart fs-2 text-primary"></i>
+                        <p class="mt-2 mb-0">Kecantikan</p>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#" class="d-block p-3 border rounded text-decoration-none text-dark card-shop h-100">
+                        <i class="bi bi-bicycle fs-2 text-primary"></i>
+                        <p class="mt-2 mb-0">Olahraga</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!--keterangan2-->
+        <section class="mb-5">
+            <h2 class="mb-3">Pilihan Untukmu <i class="bi bi-lightning-fill text-warning"></i></h2>
+
+            <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2">
+
+                <div class="col mb-3">
+                    <div class="card h-100 shadow-sm card-product-fixed">
+                        <img src="assets/img/Headphone Bluetooth Premium.jfif" class="card-img-top" alt="Produk 1">
+                        <div class="card-body">
+                            <h5 class="card-title h6">Headphone Bluetooth Premium</h5>
+                            <p class="card-text fw-bold text-danger mb-1">Rp 350.000</p>
+                            <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning"></i> 4.8 | 120
+                                Terjual</p>
+                            <p class="text-muted small">Jakarta Barat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col mb-3">
+                    <div class="card h-100 shadow-sm card-product-fixed">
+                        <img src="assets/img/Sneakers Pria Sporty.jfif" class="card-img-top" alt="Produk 2">
+                        <div class="card-body">
+                            <h5 class="card-title h6">Sneakers Pria Sporty</h5>
+                            <p class="card-text fw-bold text-danger mb-1">Rp 512.000</p>
+                            <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning"></i> 4.5 | 88
+                                Terjual</p>
+                            <p class="text-muted small">Bandung</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col mb-3">
+                    <div class="card h-100 shadow-sm card-product-fixed">
+                        <img src="assets/img/Dress Katun Santai.jfif" class="card-img-top" alt="Produk 3">
+                        <div class="card-body">
+                            <h5 class="card-title h6">Dress Katun Santai</h5>
+                            <p class="card-text fw-bold text-danger mb-1">Rp 180.000</p>
+                            <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning"></i> 4.7 | 210
+                                Terjual</p>
+                            <p class="text-muted small">Surabaya</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col mb-3">
+                    <div class="card h-100 shadow-sm card-product-fixed">
+                        <img src="assets/img/Smartwatch Tahan Air.jfif" class="card-img-top" alt="Produk 4">
+                        <div class="card-body">
+                            <h5 class="card-title h6">Smartwatch Tahan Air</h5>
+                            <p class="card-text fw-bold text-danger mb-1">Rp 990.000</p>
+                            <p class="text-muted small mb-1"><i class="bi bi-star-fill text-warning"></i> 4.9 | 55
+                                Terjual</p>
+                            <p class="text-muted small">Jakarta Utara</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!--keterangan3-->
+        <section class="mb-6">
+            <div class="row">
+                <div class="col-md-7">
+                    <h2 class="mb-3">Toko Pilihan <i class="bi bi-patch-check-fill text-info"></i></h2>
+                    <div class="row row-cols-3 g-3">
+                        <div class="col">
+                            <div class="card text-center p-3 card-shop shadow-sm h-100">
+                                <img src="assets/img/logo-1.png" class="rounded-circle mx-auto mb-2 card-img-top"
+                                    alt="Logo Toko">
+                                <p class="fw-bold mb-1">Easy Store</p>
+                                <small class="text-warning"><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i> 4.9</small>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card text-center p-3 card-shop shadow-sm h-100">
+                                <img src="assets/img/logo-3.jfif" class="rounded-circle mx-auto mb-2 card-img-top"
+                                    alt="Logo Toko">
+                                <p class="fw-bold mb-1">Fiona Fashion</p>
+                                <small class="text-warning"><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.6</small>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card text-center p-3 card-shop shadow-sm h-100">
+                                <img src="assets/img/logo-2.png" class="rounded-circle mx-auto mb-2 card-img-top"
+                                    alt="Logo Toko">
+                                <p class="fw-bold mb-1">Home Store</p>
+                                <small class="text-warning"><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i> 4.8</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--keterangan4-->
+                <div class="col-md-5">
+                    <h2 class="mb-3 mt-3">Jaminan</h2>
+                    <div class="row text-center">
+                        <div class="col">
+                            <i class="bi bi-shield-lock-fill fs-3 text-success"></i>
+                            <p class="small mt-2">Pembayaran Aman</p>
+                        </div>
+                        <div class="col">
+                            <i class="bi bi-truck-flatbed fs-3 text-info"></i>
+                            <p class="small mt-2">Pengiriman Cepat</p>
+                        </div>
+                        <div class="col">
+                            <i class="bi bi-hand-thumbs-up-fill fs-3 text-primary"></i>
+                            <p class="small mt-2">1 Juta Transaksi Berhasil</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!--footer-->
+    <footer class="bg-light py-4 mt-5 border-top">
+        <div class="container text-center">
+            <p class="text-muted small mb-3">© 2025 Marketplace Anda. Semua Hak Dilindungi.</p>
+            <div class="d-flex justify-content-center gap-4 small">
+                <a href="#" class="text-decoration-none text-muted">Tentang Kami</a>
+                <a href="#" class="text-decoration-none text-muted">Bantuan</a>
+                <a href="#" class="text-decoration-none text-muted">Syarat & Ketentuan</a>
+                <a href="#" class="text-decoration-none text-muted">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
